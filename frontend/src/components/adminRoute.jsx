@@ -3,7 +3,7 @@ import { Navigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
 // Client-side navigation gate only. Backend product APIs are intentionally public.
-export const ADMIN_UID = 'HRp1OmLUDUOjxiKXTHrd4d4QYy92';
+export const ADMIN_UID = 'A1EWzDTyiMaPwjdZT8YbzC1xjdr2';
 
 export default function AdminRoute({ children }) {
   const { user, loading } = useAuth();
